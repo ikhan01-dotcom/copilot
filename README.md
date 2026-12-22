@@ -2,7 +2,7 @@
 
 A Windows desktop app and offline study page for embedded systems and electronics interviews. Includes English and Hinglish answers, short recall cues, numbered explanations and 103 practice questions.
 
-## Offline practice
+## Offline practice hvhjh
 
 Open **Practice.html** in a browser. Filter by topic or difficulty, try answering from the cues, then reveal the answer. No account or API key is needed for the study page.
 
