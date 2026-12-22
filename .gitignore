@@ -1,0 +1,17 @@
+# Ignore everything except the distributable sources and documentation.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/profile.example.json
+!/practice_bank.txt
+!/Practice.html
+!/Start.bat
+!/copilot_overlay.py
+!/answer_layout.py
+!/benchmark_answers.py
+!/build_practice.py
+!/practice_bank.py
+!/local_engine.py
+!/recall.py
+!/test_*.py

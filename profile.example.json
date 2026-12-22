@@ -1,0 +1,32 @@
+{
+  "candidate_name": "Candidate",
+  "domain_title": "Engineering practice",
+  "system_prompt": "Help me practice technical interviews. Use only supplied facts about my background. Explain assumptions, trade-offs and verification steps.",
+  "master_topics": [
+    {
+      "id": "intro",
+      "title": "Tell me about yourself",
+      "button_label": "Introduction",
+      "keywords": [
+        "yourself",
+        "intro",
+        "background",
+        "apne baare mein batao"
+      ],
+      "answer": "Start with your background. Explain your technical focus. Give one relevant example from your own work.",
+      "answer_hinglish": "Apna background batao. Phir technical focus samjhao aur apne kaam ka ek relevant example do."
+    },
+    {
+      "id": "strengths",
+      "title": "What are your strengths?",
+      "button_label": "Strengths",
+      "keywords": [
+        "strengths",
+        "strength",
+        "why should we hire you"
+      ],
+      "answer": "Describe a real debugging problem. Explain how you isolated the cause. Show how you verified the fix.",
+      "answer_hinglish": "Apne debugging ka ek real example do. Batayein ki cause kaise isolate kiya aur fix kaise verify kiya."
+    }
+  ]
+}

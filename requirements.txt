@@ -1,0 +1,6 @@
+soundcard
+SpeechRecognition
+numpy
+scipy
+websockets
+pywin32
